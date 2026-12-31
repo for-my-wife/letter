@@ -47,6 +47,7 @@ button {
 /* INTRO */
 
 .intro {
+  min-height: 100vh;
   min-height: 100svh;
   display: flex;
   align-items: center;
@@ -205,6 +206,7 @@ button {
 
 .paper {
   position: relative;
+  width: 100%;
   max-width: 700px;
   margin: auto;
   padding: clamp(28px, 7vw, 65px);
@@ -280,16 +282,195 @@ button {
   margin-bottom: 0;
 }
 
-.final-button {
+.letter-section > .final-button {
   margin-top: 35px;
+}
+
+/* CONVERSATION MEMORIES */
+
+.memories-section {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 65px 18px 85px;
+  background:
+    radial-gradient(circle at 10% 10%, #f1dce0 0, transparent 35%),
+    radial-gradient(circle at 90% 90%, #eadbd2 0, transparent 35%),
+    #f7eee9;
+  animation: appear 0.8s ease both;
+}
+
+.memories-content {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.memories-eyebrow {
+  display: block;
+  color: #b77d8b;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.memories-content h2 {
+  color: #a46e7c;
+  font-family: 'Dancing Script', cursive;
+  font-size: clamp(38px, 9vw, 55px);
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.memories-intro {
+  max-width: 390px;
+  margin: 0 auto 38px;
+  color: #987c80;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+/* SCREENSHOT GRID */
+
+.memories-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  align-items: start;
+}
+
+.memory-photo {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 7px;
+  background: #fffaf5;
+  border: 1px solid #ead8d0;
+  border-radius: 5px;
+  box-shadow: 0 7px 20px #805b5018;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.memory-photo:nth-child(even) {
+  transform: translateY(13px);
+}
+
+.memory-photo:active {
+  transform: scale(0.97);
+}
+
+.memory-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+}
+
+.memory-photo:focus-visible {
+  outline: 3px solid var(--rose);
+  outline-offset: 4px;
+}
+
+.memories-ending {
+  color: #987c80;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  line-height: 1.6;
+  margin: 48px auto 0;
+}
+
+.memories-section .final-button {
+  margin-top: 28px;
+}
+
+/* LIGHTBOX */
+
+.memory-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 55px 30px;
+  background: #211b22f5;
+  animation: appear 0.25s ease both;
+}
+
+.memory-lightbox img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 76svh;
+  object-fit: contain;
+  border-radius: 5px;
+  box-shadow: 0 10px 40px #00000055;
+}
+
+.memory-lightbox p {
+  color: #f5dce5;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  margin-top: 17px;
+  text-align: center;
+}
+
+.close-memory {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #ffffff18;
+  color: white;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.lightbox-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 48px;
+  border-radius: 30px;
+  background: #ffffff18;
+  color: #fff;
+  font-size: 32px;
+  line-height: 1;
+}
+
+.lightbox-arrow.previous {
+  left: 8px;
+}
+
+.lightbox-arrow.next {
+  right: 8px;
+}
+
+.memory-counter {
+  color: #e8c9ce;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 12px;
+}
+
+body.lightbox-open {
+  overflow: hidden;
 }
 
 /* STAR EXPERIENCE */
 
 .stars-section {
+  min-height: 100vh;
   min-height: 100svh;
   position: relative;
-  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -300,14 +481,12 @@ button {
     radial-gradient(ellipse at 50% 45%, #44334f 0%, transparent 65%),
     radial-gradient(circle at 15% 15%, #49364d 0%, transparent 35%),
     linear-gradient(160deg, #171827, #292035 55%, #38263c);
-  animation: appear 1.2s ease both;
+  animation: appear 1s ease both;
 }
 
 .stars-content {
   width: 100%;
   max-width: 600px;
-  position: relative;
-  z-index: 2;
 }
 
 .stars-eyebrow {
@@ -343,6 +522,8 @@ button {
   letter-spacing: 1.5px;
 }
 
+/* NIGHT SKY */
+
 .night-sky {
   position: relative;
   width: min(100%, 460px);
@@ -374,7 +555,6 @@ button {
   color: #ffe6a9;
   font-size: 27px;
   text-shadow: 0 0 12px #ffe6a9, 0 0 25px #e5b8ef;
-  cursor: pointer;
   animation: starGlow 2s ease-in-out infinite alternate;
   transition: transform 0.3s ease, color 0.3s ease;
 }
@@ -400,19 +580,20 @@ button {
   transform: scale(1.4);
 }
 
+/* STAR MESSAGE: NORMAL FLOW, NO OVERLAP */
+
 .star-message {
-  position: absolute;
+  position: relative;
   z-index: 5;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: min(92%, 370px);
-  padding: 25px 22px;
+  width: min(370px, 100%);
+  margin: 0 auto;
+  padding: 25px 20px;
   border: 1px solid #e9c5dc66;
   border-radius: 18px;
   background: #30283def;
   box-shadow: 0 10px 45px #00000055, 0 0 25px #e8b9e522;
-  animation: appear 0.8s ease both;
+  animation: appear 0.5s ease both;
+  overflow-wrap: break-word;
 }
 
 .message-heart {
@@ -473,12 +654,12 @@ button {
   color: #38263c;
   font-size: 12px;
   box-shadow: 0 5px 20px #e8bfd133;
-  cursor: pointer;
 }
 
 /* FINAL MESSAGE */
 
 .final-section {
+  min-height: 100vh;
   min-height: 100svh;
   padding: 35px 25px;
   display: flex;
@@ -489,7 +670,7 @@ button {
   background:
     radial-gradient(circle at 50% 35%, #76505b 0, transparent 55%),
     #29202d;
-  animation: appear 1.2s ease both;
+  animation: appear 1s ease both;
 }
 
 .final-content {
@@ -537,6 +718,23 @@ button {
   color: #bda9ad;
   font-size: 12px;
   letter-spacing: 2px;
+}
+
+/* MUSIC CONTROL */
+
+#musicToggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+  padding: 11px 17px;
+  border: 1px solid #d8b5bc;
+  border-radius: 30px;
+  background: #fffaf5;
+  color: #98707a;
+  font-family: inherit;
+  font-size: 13px;
+  box-shadow: 0 4px 15px #5028321a;
 }
 
 /* ANIMATIONS */
@@ -590,15 +788,61 @@ button {
   }
 }
 
+@media (min-width: 600px) {
+  .memories-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .memory-photo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 26px #805b5029;
+  }
+
+  .memory-photo:nth-child(even):hover {
+    transform: translateY(5px);
+  }
+}
+
 /* MOBILE */
 
 @media (max-width: 480px) {
   .night-sky {
-    height: 290px;
+    height: auto;
+    min-height: 310px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 25px 0;
+  }
+
+  .night-sky:has(.star-message:not(.hidden)) {
+    min-height: 0;
   }
 
   .star-message {
-    padding: 20px 16px;
+    width: 100%;
+    padding: 22px 18px;
+  }
+
+  .stars-section {
+    padding: 45px 16px;
+  }
+
+  .stars-content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .same-sky {
+    font-size: 24px;
+  }
+
+  .memory-lightbox {
+    padding-left: 42px;
+    padding-right: 42px;
   }
 }
 
@@ -610,59 +854,6 @@ button {
   *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
-  }
-}
-
-/* FIX: STAR MESSAGE MOBILE OVERFLOW */
-
-.night-sky:has(.star-message:not(.hidden)) {
-  height: auto;
-  min-height: 310px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px 0;
-}
-
-.star-message {
-  position: relative;
-  top: auto;
-  left: auto;
-  transform: none;
-  width: min(370px, calc(100vw - 40px));
-  max-width: 100%;
-  margin: 0 auto;
-  padding: 24px 20px;
-  overflow-wrap: break-word;
-  word-wrap: break-word;
-}
-
-.star-message h3,
-.star-message p {
-  max-width: 100%;
-  overflow-wrap: break-word;
-}
-
-@media (max-width: 480px) {
-  .stars-section {
-    padding: 45px 16px;
-  }
-
-  .stars-content {
-    width: 100%;
-    min-width: 0;
-  }
-
-  .night-sky {
-    width: 100%;
-  }
-
-  .star-message {
-    width: 100%;
-    padding: 22px 18px;
-  }
-
-  .same-sky {
-    font-size: 24px;
+    scroll-behavior: auto !important;
   }
 }
