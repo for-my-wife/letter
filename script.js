@@ -5,10 +5,16 @@ const openButton = document.getElementById('openLetter');
 const intro = document.getElementById('intro');
 const letterSection = document.getElementById('letterSection');
 
-const finalButton = document.getElementById('finalButton');
+const starsButton = document.getElementById('starsButton');
+const starsSection = document.getElementById('starsSection');
+
+const continueFromStars = document.getElementById('continueFromStars');
 const finalSection = document.getElementById('finalSection');
 
-// background music
+const starMessage = document.getElementById('starMessage');
+
+// BACKGROUND MUSIC
+
 const bgm = new Audio('bgm.mp3');
 
 bgm.loop = true;
@@ -18,7 +24,8 @@ let musicStarted = false;
 let musicEnabled = true;
 let fadeInterval = null;
 
-// music control button
+// MUSIC BUTTON
+
 const musicButton = document.createElement('button');
 
 musicButton.id = 'musicToggle';
@@ -42,7 +49,8 @@ Object.assign(musicButton.style, {
 
 document.body.appendChild(musicButton);
 
-// smoothly adjust music volume
+// MUSIC FADE
+
 function fadeMusic(targetVolume) {
   clearInterval(fadeInterval);
 
@@ -59,7 +67,8 @@ function fadeMusic(targetVolume) {
   }, 100);
 }
 
-// start music after the envelope is opened
+// START MUSIC
+
 async function startMusic() {
   if (musicStarted) return;
 
@@ -77,11 +86,13 @@ async function startMusic() {
   }
 }
 
-// toggle music
+// MUSIC TOGGLE
+
 musicButton.addEventListener('click', async () => {
   musicEnabled = !musicEnabled;
 
   if (musicEnabled) {
+
     if (!musicStarted) {
       await startMusic();
     } else {
@@ -91,12 +102,15 @@ musicButton.addEventListener('click', async () => {
     musicButton.textContent = '♫ music on';
 
   } else {
+
     fadeMusic(0);
     musicButton.textContent = '♫ music off';
+
   }
 });
 
-// open the envelope
+// OPEN ENVELOPE
+
 openButton.addEventListener('click', () => {
 
   openButton.disabled = true;
@@ -108,7 +122,6 @@ openButton.addEventListener('click', () => {
   setTimeout(() => {
 
     intro.classList.add('hidden');
-
     letterSection.classList.remove('hidden');
 
     window.scrollTo({
@@ -120,11 +133,46 @@ openButton.addEventListener('click', () => {
 
 });
 
-// reveal the final surprise
-finalButton.addEventListener('click', () => {
+// OPEN STAR EXPERIENCE
+
+starsButton.addEventListener('click', () => {
 
   letterSection.classList.add('hidden');
+  starsSection.classList.remove('hidden');
 
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+
+});
+
+// INTERACTIVE STARS
+
+const memoryStars = document.querySelectorAll('.memory-star');
+
+memoryStars.forEach((star) => {
+
+  star.addEventListener('click', () => {
+
+    memoryStars.forEach((item) => {
+      item.classList.remove('selected');
+    });
+
+    star.classList.add('selected');
+
+    starMessage.classList.remove('hidden');
+    continueFromStars.classList.remove('hidden');
+
+  });
+
+});
+
+// FINAL SURPRISE
+
+continueFromStars.addEventListener('click', () => {
+
+  starsSection.classList.add('hidden');
   finalSection.classList.remove('hidden');
 
   window.scrollTo({
@@ -134,7 +182,8 @@ finalButton.addEventListener('click', () => {
 
 });
 
-// subtle floating hearts
+// FLOATING HEARTS
+
 function createHeart() {
 
   const heart = document.createElement('span');
@@ -167,9 +216,11 @@ heartStyle.textContent = `
       transform: translateY(0) rotate(0deg);
       opacity: 0;
     }
+
     15% {
       opacity: 0.5;
     }
+
     to {
       transform: translateY(-110vh) rotate(35deg);
       opacity: 0;
