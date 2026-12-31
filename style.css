@@ -612,3 +612,57 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* FIX: STAR MESSAGE MOBILE OVERFLOW */
+
+.night-sky:has(.star-message:not(.hidden)) {
+  height: auto;
+  min-height: 310px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.star-message {
+  position: relative;
+  top: auto;
+  left: auto;
+  transform: none;
+  width: min(370px, calc(100vw - 40px));
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 24px 20px;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.star-message h3,
+.star-message p {
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 480px) {
+  .stars-section {
+    padding: 45px 16px;
+  }
+
+  .stars-content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .night-sky {
+    width: 100%;
+  }
+
+  .star-message {
+    width: 100%;
+    padding: 22px 18px;
+  }
+
+  .same-sky {
+    font-size: 24px;
+  }
+}
