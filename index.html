@@ -6,12 +6,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f7eee9">
 
-  <title>a letter for you, my wife ♡</title>
+  <title>a letter for you, mommy ♡</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
@@ -22,7 +22,6 @@
 
     <!-- opening screen -->
     <section class="intro" id="intro">
-
       <div class="intro-content">
 
         <span class="eyebrow">a little something for you</span>
@@ -32,7 +31,6 @@
         <p>i wrote something for you, mommy.</p>
 
         <div class="envelope-wrapper" id="envelope">
-
           <div class="envelope">
             <div class="envelope-back"></div>
             <div class="letter-preview"></div>
@@ -40,7 +38,6 @@
             <div class="envelope-flap"></div>
             <div class="wax-seal">♡</div>
           </div>
-
         </div>
 
         <button id="openLetter" class="open-button">
@@ -52,7 +49,6 @@
         </span>
 
       </div>
-
     </section>
 
 
@@ -63,15 +59,15 @@
 
         <div class="paper-decoration">♡</div>
 
-        <span class="letter-date">january 1 · a new beginning</span>
+        <span class="letter-date">
+          january 1 · a new beginning
+        </span>
 
         <h2>to my mommy,</h2>
 
-        <article class="letter-content" id="letterContent">
+        <article class="letter-content">
 
-          <p>
-            hello, mommy. happy new year!
-          </p>
+          <p>hello, mommy. happy new year!</p>
 
           <p>
             we spent two christmases and two new years together.
@@ -195,9 +191,86 @@
 
       </div>
 
-      <button id="finalButton" class="final-button">
-        one more thing... ♡
+      <button id="starsButton" class="final-button">
+        a little promise... ✦
       </button>
+
+    </section>
+
+
+    <!-- star promise -->
+    <section class="stars-section hidden" id="starsSection">
+
+      <div class="stars-content">
+
+        <span class="stars-eyebrow">
+          a little promise between us
+        </span>
+
+        <h2>
+          somewhere in the stars,<br>
+          i remember you.
+        </h2>
+
+        <p class="stars-intro">
+          even when we're far apart, we're looking at the same sky.
+          and maybe that's one beautiful thing about us.
+        </p>
+
+        <p class="stars-instruction">
+          touch a little star, mommy. ♡
+        </p>
+
+        <div class="night-sky">
+
+          <span class="star-decoration star-a">✦</span>
+          <span class="star-decoration star-b">✧</span>
+          <span class="star-decoration star-c">✦</span>
+          <span class="star-decoration star-d">✧</span>
+          <span class="star-decoration star-e">✦</span>
+          <span class="star-decoration star-f">✧</span>
+
+          <button class="memory-star star-one" aria-label="touch the first star">✦</button>
+          <button class="memory-star star-two" aria-label="touch the second star">✦</button>
+          <button class="memory-star star-three" aria-label="touch the third star">✦</button>
+          <button class="memory-star star-four" aria-label="touch the fourth star">✦</button>
+          <button class="memory-star star-five" aria-label="touch the fifth star">✦</button>
+
+          <div class="star-message hidden" id="starMessage">
+
+            <span class="message-heart">♡</span>
+
+            <p>remember, mommy...</p>
+
+            <h3>
+              whenever you see a star,
+              think of me.
+            </h3>
+
+            <p class="star-message-detail">
+              because somewhere beneath this same sky,
+              i'll be looking at the stars and remembering you, too.
+            </p>
+
+            <span class="message-signature">— warren ♡</span>
+
+          </div>
+
+        </div>
+
+        <p class="same-sky">
+          different places, same sky.
+        </p>
+
+        <p class="same-sky-subtitle">
+          always a little closer than we think. ♡
+        </p>
+
+        <button id="continueFromStars" class="stars-continue hidden">
+          one last thing... ♡
+        </button>
+
+      </div>
 
     </section>
 
