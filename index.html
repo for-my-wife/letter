@@ -13,299 +13,396 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 
 <body>
 
-  <main class="experience">
+<main class="experience">
 
-    <!-- opening screen -->
-    <section class="intro" id="intro">
-      <div class="intro-content">
+  <!-- ENVELOPE -->
+  <section class="intro" id="intro">
+    <div class="intro-content">
 
-        <span class="eyebrow">a little something for you</span>
+      <span class="eyebrow">a little something for you</span>
 
-        <h1>before the year begins...</h1>
+      <h1>before the year begins...</h1>
 
-        <p>i wrote something for you, mommy.</p>
+      <p>i wrote something for you, mommy.</p>
 
-        <div class="envelope-wrapper" id="envelope">
-          <div class="envelope">
-            <div class="envelope-back"></div>
-            <div class="letter-preview"></div>
-            <div class="envelope-front"></div>
-            <div class="envelope-flap"></div>
-            <div class="wax-seal">♡</div>
-          </div>
+      <div class="envelope-wrapper" id="envelope">
+        <div class="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter-preview"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="wax-seal">♡</div>
         </div>
+      </div>
 
-        <button id="openLetter" class="open-button">
-          open your letter ♡
+      <button id="openLetter" class="open-button">
+        open your letter ♡
+      </button>
+
+      <span class="small-note">
+        made with love, just for you.
+      </span>
+
+    </div>
+  </section>
+
+
+  <!-- MAIN LETTER -->
+  <section class="letter-section hidden" id="letterSection">
+
+    <div class="paper">
+
+      <div class="paper-decoration">♡</div>
+
+      <span class="letter-date">
+        january 1 · a new beginning
+      </span>
+
+      <h2>to my mommy,</h2>
+
+      <article class="letter-content">
+
+        <p>hello, mommy. happy new year!</p>
+
+        <p>
+          we spent two christmases and two new years together.
+          we've been through so many things, we've fallen in love,
+          we separated, and somehow, here we are again.
+          there's WE again.
+        </p>
+
+        <p>
+          and honestly, i never thought we'd get to experience
+          another year together, but here we are, given another
+          chance to make more memories, to understand each other
+          better, and to love each other in ways we probably
+          couldn't before.
+        </p>
+
+        <p>
+          ang dami na nating pinagdaanan, mommy. may mga araw
+          na masaya tayo, may mga araw na hindi tayo
+          magkaintindihan, may mga pagkakataong nasaktan natin
+          ang isa't isa, and there were moments when we didn't
+          even know if we'd find our way back.
+          pero kahit gano'n, i'm grateful that our paths
+          crossed again.
+        </p>
+
+        <p>
+          i know we're not the same people we were when we
+          first started. we've changed, we've learned, and
+          we've grown through everything that happened
+          between us. and i hope this time, we get to do
+          things differently.
+        </p>
+
+        <p>
+          hindi naman kailangang maging perfect ang lahat.
+          i just want us to be genuine with each other,
+          to communicate kahit mahirap, to choose understanding
+          over pride, and to never make each other feel alone
+          in this relationship.
+        </p>
+
+        <p>
+          i want more ordinary days with you. more random
+          conversations, kulit moments, late-night talks,
+          little updates about our day, and even those small
+          things that might seem unimportant to others but
+          mean so much to us.
+        </p>
+
+        <p>
+          gusto ko pang makilala ka sa mga paraang hindi ko
+          pa nagagawa. i want to witness more versions of you,
+          even the ones you sometimes struggle to show.
+        </p>
+
+        <p>
+          and mommy, i hope you know how much i appreciate you.
+          hindi man palaging nasasabi, i'm thankful for your
+          presence, for your patience, and for the love you've
+          given me.
+        </p>
+
+        <p>
+          i hope i can make you feel loved, appreciated,
+          and understood, not just through words but through
+          the way i treat you every single day.
+        </p>
+
+        <p>
+          this new year, i don't want to make promises na puro
+          magaganda lang pakinggan. i want to make memories
+          that will actually mean something.
+        </p>
+
+        <p>
+          i want us to have more reasons to smile, more things
+          to look forward to, and more moments where we can
+          look at each other and say, "we made it through
+          that, too."
+        </p>
+
+        <p>
+          if there's one thing i wish for us, it's that we
+          don't lose ourselves while loving each other.
+          sana we continue to grow individually while growing
+          together.
+        </p>
+
+        <p>
+          sana this time, we become each other's safe place,
+          not another reason to feel afraid of losing someone.
+        </p>
+
+        <p>
+          two christmases, two new years, and hopefully,
+          marami pang susunod. i don't know exactly what
+          this year has waiting for us, but i'm genuinely
+          happy that i get to welcome it with you again.
+        </p>
+
+        <p>
+          here's to us, mommy. to our second chances,
+          to the love that found its way back, and to
+          everything we have yet to experience.
+        </p>
+
+        <p>
+          happy new year, my mommy. i'm glad there's WE again.
+          and this time, i hope we make it a beautiful one.
+        </p>
+
+      </article>
+
+      <div class="letter-signature">
+        <span>with all my love,</span>
+        <strong>warren ♡</strong>
+      </div>
+
+      <div class="paper-decoration bottom-heart">♡</div>
+
+    </div>
+
+    <button id="memoriesButton" class="final-button">
+      our little moments ♡
+    </button>
+
+  </section>
+
+
+  <!-- CONVERSATION MEMORIES -->
+  <section class="memories-section hidden" id="memoriesSection">
+
+    <div class="memories-content">
+
+      <span class="memories-eyebrow">
+        a little collection of us
+      </span>
+
+      <h2>our little moments ♡</h2>
+
+      <p class="memories-intro">
+        little words, random conversations, and moments
+        i never want to forget.
+      </p>
+
+      <div class="memories-gallery">
+
+        <button class="memory-photo" data-image="01" aria-label="View memory 1">
+          <img src="assets/memories/memory-01.webp" alt="Conversation memory 1" loading="lazy">
         </button>
 
-        <span class="small-note">
-          made with love, just for you.
-        </span>
+        <button class="memory-photo" data-image="02" aria-label="View memory 2">
+          <img src="assets/memories/memory-02.webp" alt="Conversation memory 2" loading="lazy">
+        </button>
+
+        <button class="memory-photo" data-image="03" aria-label="View memory 3">
+          <img src="assets/memories/memory-03.webp" alt="Conversation memory 3" loading="lazy">
+        </button>
+
+        <button class="memory-photo" data-image="04" aria-label="View memory 4">
+          <img src="assets/memories/memory-04.webp" alt="Conversation memory 4" loading="lazy">
+        </button>
+
+        <button class="memory-photo" data-image="05" aria-label="View memory 5">
+          <img src="assets/memories/memory-05.webp" alt="Conversation memory 5" loading="lazy">
+        </button>
+
+        <button class="memory-photo" data-image="06" aria-label="View memory 6">
+          <img src="assets/memories/memory-06.webp" alt="Conversation memory 6" loading="lazy">
+        </button>
+
+        <button class="memory-photo" data-image="07" aria-label="View memory 7">
+          <img src="assets/memories/memory-07.webp" alt="Conversation memory 7" loading="lazy">
+        </button>
+
+        <button class="memory-photo" data-image="08" aria-label="View memory 8">
+          <img src="assets/memories/memory-08.webp" alt="Conversation memory 8" loading="lazy">
+        </button>
+
+        <button class="memory-photo" data-image="09" aria-label="View memory 9">
+          <img src="assets/memories/memory-09.webp" alt="Conversation memory 9" loading="lazy">
+        </button>
+
+        <button class="memory-photo" data-image="10" aria-label="View memory 10">
+          <img src="assets/memories/memory-10.webp" alt="Conversation memory 10" loading="lazy">
+        </button>
 
       </div>
-    </section>
 
-
-    <!-- main letter -->
-    <section class="letter-section hidden" id="letterSection">
-
-      <div class="paper">
-
-        <div class="paper-decoration">♡</div>
-
-        <span class="letter-date">
-          january 1 · a new beginning
-        </span>
-
-        <h2>to my mommy,</h2>
-
-        <article class="letter-content">
-
-          <p>hello, mommy. happy new year!</p>
-
-          <p>
-            we spent two christmases and two new years together.
-            we've been through so many things, we've fallen in love,
-            we separated, and somehow, here we are again.
-            there's WE again.
-          </p>
-
-          <p>
-            and honestly, i never thought we'd get to experience
-            another year together, but here we are, given another
-            chance to make more memories, to understand each other
-            better, and to love each other in ways we probably
-            couldn't before.
-          </p>
-
-          <p>
-            ang dami na nating pinagdaanan, mommy. may mga araw
-            na masaya tayo, may mga araw na hindi tayo
-            magkaintindihan, may mga pagkakataong nasaktan natin
-            ang isa't isa, and there were moments when we didn't
-            even know if we'd find our way back.
-            pero kahit gano'n, i'm grateful that our paths
-            crossed again.
-          </p>
-
-          <p>
-            i know we're not the same people we were when we
-            first started. we've changed, we've learned, and
-            we've grown through everything that happened
-            between us. and i hope this time, we get to do
-            things differently.
-          </p>
-
-          <p>
-            hindi naman kailangang maging perfect ang lahat.
-            i just want us to be genuine with each other,
-            to communicate kahit mahirap, to choose understanding
-            over pride, and to never make each other feel alone
-            in this relationship.
-          </p>
-
-          <p>
-            i want more ordinary days with you. more random
-            conversations, kulit moments, late-night talks,
-            little updates about our day, and even those small
-            things that might seem unimportant to others but
-            mean so much to us.
-          </p>
-
-          <p>
-            gusto ko pang makilala ka sa mga paraang hindi ko
-            pa nagagawa. i want to witness more versions of you,
-            even the ones you sometimes struggle to show.
-          </p>
-
-          <p>
-            and mommy, i hope you know how much i appreciate you.
-            hindi man palaging nasasabi, i'm thankful for your
-            presence, for your patience, and for the love you've
-            given me.
-          </p>
-
-          <p>
-            i hope i can make you feel loved, appreciated,
-            and understood, not just through words but through
-            the way i treat you every single day.
-          </p>
-
-          <p>
-            this new year, i don't want to make promises na puro
-            magaganda lang pakinggan. i want to make memories
-            that will actually mean something.
-          </p>
-
-          <p>
-            i want us to have more reasons to smile, more things
-            to look forward to, and more moments where we can
-            look at each other and say, "we made it through
-            that, too."
-          </p>
-
-          <p>
-            if there's one thing i wish for us, it's that we
-            don't lose ourselves while loving each other.
-            sana we continue to grow individually while growing
-            together.
-          </p>
-
-          <p>
-            sana this time, we become each other's safe place,
-            not another reason to feel afraid of losing someone.
-          </p>
-
-          <p>
-            two christmases, two new years, and hopefully,
-            marami pang susunod. i don't know exactly what
-            this year has waiting for us, but i'm genuinely
-            happy that i get to welcome it with you again.
-          </p>
-
-          <p>
-            here's to us, mommy. to our second chances,
-            to the love that found its way back, and to
-            everything we have yet to experience.
-          </p>
-
-          <p>
-            happy new year, my mommy. i'm glad there's WE again.
-            and this time, i hope we make it a beautiful one.
-          </p>
-
-        </article>
-
-        <div class="letter-signature">
-          <span>with all my love,</span>
-          <strong>warren ♡</strong>
-        </div>
-
-        <div class="paper-decoration bottom-heart">♡</div>
-
-      </div>
+      <p class="memories-ending">
+        and these are only a few of the moments i've kept. ♡
+      </p>
 
       <button id="starsButton" class="final-button">
         a little promise... ✦
       </button>
 
-    </section>
+    </div>
+
+  </section>
 
 
-    <!-- star promise -->
-    <section class="stars-section hidden" id="starsSection">
+  <!-- IMAGE LIGHTBOX -->
+  <div class="memory-lightbox hidden" id="memoryLightbox">
 
-      <div class="stars-content">
+    <button id="closeMemory" class="close-memory" aria-label="Close image">
+      ×
+    </button>
 
-        <span class="stars-eyebrow">
-          a little promise between us
-        </span>
+    <button id="previousMemory" class="lightbox-arrow previous" aria-label="Previous image">
+      ‹
+    </button>
 
-        <h2>
-          somewhere in the stars,<br>
-          i remember you.
-        </h2>
+    <img id="lightboxImage" src="" alt="Enlarged conversation screenshot">
 
-        <p class="stars-intro">
-          even when we're far apart, we're looking at the same sky.
-          and maybe that's one beautiful thing about us.
-        </p>
+    <button id="nextMemory" class="lightbox-arrow next" aria-label="Next image">
+      ›
+    </button>
 
-        <p class="stars-instruction">
-          touch a little star, mommy. ♡
-        </p>
+    <span id="memoryCounter" class="memory-counter">1 / 10</span>
 
-        <div class="night-sky">
+    <p>one of my favorite little moments. ♡</p>
 
-          <span class="star-decoration star-a">✦</span>
-          <span class="star-decoration star-b">✧</span>
-          <span class="star-decoration star-c">✦</span>
-          <span class="star-decoration star-d">✧</span>
-          <span class="star-decoration star-e">✦</span>
-          <span class="star-decoration star-f">✧</span>
+  </div>
 
-          <button class="memory-star star-one" aria-label="touch the first star">✦</button>
-          <button class="memory-star star-two" aria-label="touch the second star">✦</button>
-          <button class="memory-star star-three" aria-label="touch the third star">✦</button>
-          <button class="memory-star star-four" aria-label="touch the fourth star">✦</button>
-          <button class="memory-star star-five" aria-label="touch the fifth star">✦</button>
 
-          <div class="star-message hidden" id="starMessage">
+  <!-- STAR PROMISE -->
+  <section class="stars-section hidden" id="starsSection">
 
-            <span class="message-heart">♡</span>
+    <div class="stars-content">
 
-            <p>remember, mommy...</p>
+      <span class="stars-eyebrow">
+        a little promise between us
+      </span>
 
-            <h3>
-              whenever you see a star,
-              think of me.
-            </h3>
+      <h2>
+        somewhere in the stars,<br>
+        i remember you.
+      </h2>
 
-            <p class="star-message-detail">
-              because somewhere beneath this same sky,
-              i'll be looking at the stars and remembering you, too.
-            </p>
+      <p class="stars-intro">
+        even when we're far apart, we're looking at the same sky.
+        and maybe that's one beautiful thing about us.
+      </p>
 
-            <span class="message-signature">— warren ♡</span>
+      <p class="stars-instruction">
+        touch a little star, mommy. ♡
+      </p>
 
-          </div>
+      <div class="night-sky">
+
+        <span class="star-decoration star-a">✦</span>
+        <span class="star-decoration star-b">✧</span>
+        <span class="star-decoration star-c">✦</span>
+        <span class="star-decoration star-d">✧</span>
+        <span class="star-decoration star-e">✦</span>
+        <span class="star-decoration star-f">✧</span>
+
+        <button class="memory-star star-one" aria-label="touch the first star">✦</button>
+        <button class="memory-star star-two" aria-label="touch the second star">✦</button>
+        <button class="memory-star star-three" aria-label="touch the third star">✦</button>
+        <button class="memory-star star-four" aria-label="touch the fourth star">✦</button>
+        <button class="memory-star star-five" aria-label="touch the fifth star">✦</button>
+
+        <div class="star-message hidden" id="starMessage">
+
+          <span class="message-heart">♡</span>
+
+          <p>remember, mommy...</p>
+
+          <h3>
+            whenever you see a star,
+            think of me.
+          </h3>
+
+          <p class="star-message-detail">
+            because somewhere beneath this same sky,
+            i'll be looking at the stars and remembering you, too.
+          </p>
+
+          <span class="message-signature">— warren ♡</span>
 
         </div>
 
-        <p class="same-sky">
-          different places, same sky.
-        </p>
-
-        <p class="same-sky-subtitle">
-          always a little closer than we think. ♡
-        </p>
-
-        <button id="continueFromStars" class="stars-continue hidden">
-          one last thing... ♡
-        </button>
-
       </div>
 
-    </section>
+      <p class="same-sky">
+        different places, same sky.
+      </p>
+
+      <p class="same-sky-subtitle">
+        always a little closer than we think. ♡
+      </p>
+
+      <button id="continueFromStars" class="stars-continue hidden">
+        one last thing... ♡
+      </button>
+
+    </div>
+
+  </section>
 
 
-    <!-- final surprise -->
-    <section class="final-section hidden" id="finalSection">
+  <!-- FINAL SURPRISE -->
+  <section class="final-section hidden" id="finalSection">
 
-      <div class="final-content">
+    <div class="final-content">
 
-        <span class="final-heart">♡</span>
+      <span class="final-heart">♡</span>
 
-        <span class="eyebrow">a new chapter begins</span>
+      <span class="eyebrow">a new chapter begins</span>
 
-        <h2>
-          another year.<br>
-          another chance.<br>
-          another us.
-        </h2>
+      <h2>
+        another year.<br>
+        another chance.<br>
+        another us.
+      </h2>
 
-        <p>
-          i'm happy that, out of all the possibilities,
-          i get to welcome this year with you again.
-        </p>
+      <p>
+        i'm happy that, out of all the possibilities,
+        i get to welcome this year with you again.
+      </p>
 
-        <h3>happy new year, mommy. ♡</h3>
+      <h3>happy new year, mommy. ♡</h3>
 
-        <span class="signature">always, warren.</span>
+      <span class="signature">always, warren.</span>
 
-      </div>
+    </div>
 
-    </section>
+  </section>
 
-  </main>
+</main>
 
-  <script src="script.js"></script>
+<script src="script.js?v=3"></script>
 
 </body>
 </html>
