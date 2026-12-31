@@ -8,10 +8,100 @@ const letterSection = document.getElementById('letterSection');
 const finalButton = document.getElementById('finalButton');
 const finalSection = document.getElementById('finalSection');
 
+// background music
+const bgm = new Audio('bgm.mp3');
+
+bgm.loop = true;
+bgm.volume = 0;
+
+let musicStarted = false;
+let musicEnabled = true;
+let fadeInterval = null;
+
+// music control button
+const musicButton = document.createElement('button');
+
+musicButton.id = 'musicToggle';
+musicButton.textContent = '♫ music on';
+
+Object.assign(musicButton.style, {
+  position: 'fixed',
+  bottom: '20px',
+  right: '20px',
+  zIndex: '100',
+  padding: '11px 17px',
+  border: '1px solid #d8b5bc',
+  borderRadius: '30px',
+  background: '#fffaf5',
+  color: '#98707a',
+  fontFamily: 'inherit',
+  fontSize: '13px',
+  cursor: 'pointer',
+  boxShadow: '0 4px 15px rgba(80, 40, 50, 0.10)'
+});
+
+document.body.appendChild(musicButton);
+
+// smoothly adjust music volume
+function fadeMusic(targetVolume) {
+  clearInterval(fadeInterval);
+
+  fadeInterval = setInterval(() => {
+    const difference = targetVolume - bgm.volume;
+
+    if (Math.abs(difference) < 0.02) {
+      bgm.volume = targetVolume;
+      clearInterval(fadeInterval);
+      return;
+    }
+
+    bgm.volume += difference * 0.15;
+  }, 100);
+}
+
+// start music after the envelope is opened
+async function startMusic() {
+  if (musicStarted) return;
+
+  try {
+    await bgm.play();
+
+    musicStarted = true;
+
+    if (musicEnabled) {
+      fadeMusic(0.25);
+    }
+
+  } catch (error) {
+    console.log('Music playback could not start:', error);
+  }
+}
+
+// toggle music
+musicButton.addEventListener('click', async () => {
+  musicEnabled = !musicEnabled;
+
+  if (musicEnabled) {
+    if (!musicStarted) {
+      await startMusic();
+    } else {
+      fadeMusic(0.25);
+    }
+
+    musicButton.textContent = '♫ music on';
+
+  } else {
+    fadeMusic(0);
+    musicButton.textContent = '♫ music off';
+  }
+});
+
 // open the envelope
 openButton.addEventListener('click', () => {
 
   openButton.disabled = true;
+
+  startMusic();
 
   envelope.classList.add('open');
 
